@@ -18,3 +18,7 @@ sl.no | Questions | Answers
 15 | Size of the machine ? | 1.5*1.5
 16 |   |  
 17 |   |  
+
+
+![image](https://github.com/user-attachments/assets/255cfbba-a450-496d-9160-27ac2f5507a0)
+
